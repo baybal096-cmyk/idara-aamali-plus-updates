@@ -1,0 +1,25 @@
+{
+ "build": 30,
+ "notes": [
+  "المزامنة التلقائية بقت في الخلفية من غير شباك يقفل الشاشة",
+  "تحويل بين خطوطي (من الإعدادات)",
+  "رسم الشبكة جنب الكمية في تحويل USDT",
+  "الأشخاص في «آجل على زبون» في بيع USDT",
+  "سحب والزبون يحوّل بعدين",
+  "لو جهاز واحد بس عليه عمليات جديدة، المزامنة بتاخد نسخته لوحدها من غير سؤال",
+  "كل مقاصة في «فروق اتحلّت» بقت سطر واحد، والقسم مقفول لحد ما تفتحه",
+  "إخفاء محفظة USDT رصيدها صفر، وترجع من «محافظ مخفية»"
+ ],
+ "android": {
+  "file": "https://github.com/baybal096-cmyk/idara-aamali-plus-updates/releases/download/b30/IdaraAamaliPlus-30.apk",
+  "mirror": "IdaraAamaliPlus-30.apk",
+  "sha256": "e1d52be1560e5672617d43d42c663c250b0b1a32ab0ef4f63e8b1d34f822f461",
+  "size": 19921983
+ },
+ "windows": {
+  "file": "https://github.com/baybal096-cmyk/idara-aamali-plus-updates/releases/download/b30/IdaraAamaliPlus-Setup-30.exe",
+  "mirror": "IdaraAamaliPlus-Setup-30.exe",
+  "sha256": "ba6ee49ef220937d4dd3efec6eb42248adccf290dd7ff0984c8f4cf0ba3e89e7",
+  "size": 76540198
+ }
+}
